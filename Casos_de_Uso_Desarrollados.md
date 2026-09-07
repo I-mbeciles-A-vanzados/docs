@@ -160,9 +160,7 @@ Los siguientes casos de usos describen todas las interacciones posibles entre lo
 5. El usuario selecciona los comportamientos.
 6. El sistema le muestra una interfaz con los jugadores disponibles del club y le solicita que seleccione 3 suplentes.
 7. El usuario selecciona los jugadores.
-8. El sistema le muestra un apartado, por cada jugador, para asignarles un comportamiento.
-9. El usuario selecciona los comportamientos.
-10. El sistema guarda esta configuración como equipo del club hasta que finalice el partido/liga.
+8. El sistema guarda esta configuración como equipo del club hasta que finalice el partido/liga. El sistema cierra la interfaz.
 </pre>
 
 <!-- Caso de Uso 11 -->
