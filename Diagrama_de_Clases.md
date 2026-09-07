@@ -1,0 +1,1 @@
+![](/Image/Diagrama_de_Clases.webp)
