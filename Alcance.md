@@ -36,9 +36,9 @@ El objetivo es implementar el sistema de un juego llamado "FútBot" que consiste
   * Se proporcionará un ranking global que contendrá a todos los clubes del juego junto con sus correspondientes puntos, goles a favor, goles en contra y diferencia de goles.
   * Los puntos se sumarán al club mediante victorias de ligas PÚBLICAS.
 
-* **Partidos amistosos (públicos/privados)**:
+* **Partidos amistosos**:
   * Los usuarios podrán jugar partidos amistosos contra otros usuarios a través de una invitación. Los jugadores deberán seleccionarse antes de iniciar el partido (6 jugadores, 3 titulares y 3 suplentes).
-  * Los partidos amistosos PRIVADOS no sumarán puntos para el ranking global.
+  * Los partidos amistosos no sumarán puntos para el ranking global.
 
 ## El sistema quedará exento de las siguientes funcionalidades:
 
