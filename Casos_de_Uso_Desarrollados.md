@@ -286,11 +286,11 @@ Los siguientes casos de usos describen todas las interacciones posibles entre lo
 <b>Actor Primario:</b> Usuario invitado
 <b>Precondición:</b> Los usuario está logueado en el sistema, tiene al menos 1 comportamiento, y su club tienen al menos 6 jugadores.
 <b>Escenario Exitoso Principal:</b>
-1. a) El usuario rechaza la invitación a jugar partido amistoso.
-   b) El usuario no acepta la invitación a jugar partido amistoso.
+1. El usuario rechaza la invitación a jugar partido amistoso.
 2. El sistema cierra la invitación y notifica al usuario que lo invitó.
    El sistema borra el partido.
 </pre>
+
 
 <!-- Caso de Uso 19 -->
 
