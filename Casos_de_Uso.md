@@ -18,7 +18,7 @@ Los siguientes casos de usos describen todas las interacciones posibles entre lo
 15. Abandonar Liga.
 16. Invitar a jugar amistoso.
 17. Aceptar invitación de partido amistoso.
-18. Rechazar/no aceptar invitación de partido amistoso.
+18. Rechazar invitación de partido amistoso.
 19. Cambiar el comportamiento de un jugador en un partido.
 20. Pedir un cambio de jugador.
 21. Espectar un partido de la liga.
