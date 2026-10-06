@@ -52,7 +52,7 @@
 | **`ws/{usuario_id}`** | Se crea una liga | Actualizar la lista de las ligas | `{"event":"nueva_liga", "liga_id": liga_id, "nombre_liga": liga_nombre, "minimo_jugadores": min_clubes, "maximo_clubes": max_clubes, "es_privada": bool}` |
 | | Se inicia una liga | Actualizar lista de ligas | `{"event":"liga_iniciada", "liga_id": liga_id}` |
 | | Finaliza una liga | Actualizar la lista de las ligas y el Ranking global | `{"event": "liga_finalizada", "liga_id" : liga_id}` |
-| | Se crea un club | Actualizar la lista de clubes (ranking global) | `{"event": "nuevo_club", "id_club": club_id, "nombre_club": nombre_club, "avatar": /avatar.jpg}` |
+| | Se crea un club | Actualizar la lista de clubes | `'evento': 'nuevo_club','datos': {'id':,'nombre_club': ,'avatar': }` |
 | | Invitacion a partido amistoso | Mostrar invitacion al club que fue invitado | `{"event": "invitacion", "partido_id": partido_id, "nombre_retador": nombre_club}` |
 | | Rechazo de partido amistoso | Notificar al usuario que su invitacion fue rechazada | `{"event": "rechazado", "nombre_del_invitado": nombre_club}` |
 
