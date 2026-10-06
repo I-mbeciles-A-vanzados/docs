@@ -38,7 +38,8 @@
 
 | Canal | Evento | Propósito | Mensaje |
 | :--- | :--- | :--- | :--- |
-| **`ws/partidos/{partido_id}`** | Tick | Mostrar el partido en curso en el tick actual. Timer, posiciones de la pelota y jugadores, comportamientos. | `{"event": "tick", "Jugadores": [{"id": jugador_en_partido_id, "posicion": (x,y)}]*, "pelota" : (x,y)}` |
+| **`ws/partidos/{partido_id}`** | inicio_partido | Mostrar los datos de los equipos al iniciar el partido. | `{"evento": "inicio_partido","club_izquierda": {"club_id":,"nombre": ,"titulares": [{"id": ,"dorsal": ,"nombre": }],"suplentes": [{"id": ,"dorsal": ,"nombre": }]},"club_derecha": {"club_id": ,"nombre": ,"titulares": [{"id": ,"dorsal": ,"nombre": }],"suplentes": [{"id": ,"dorsal": ,"nombre": }]}}` |
+| | Tick | Mostrar el partido en curso en el tick actual. Timer, posicion de la pelota y datos de los jugadores. | `{"evento": "tick", "Jugadores": [{"id": ,"dorsal": , "posicion": [x, y]}], "pelota": [x,y]}` |
 | | Asignacion comportamiento | Actualizar el comportamiento del jugador. Tambien se manda en tick 0. | `{"Jugador": jugador_id, "Comportamiento": nombre_comportamiento}` |
 | | Gol | Actualizar el marcador de goles | `{"event": "gol", "anotador": club_id}` |
 | | Entretiempo | Pausa el juego y efectua los cambios. | `{"event": "entretiempo", "cambios": [{"sale": jugador_en_partido_id, "entra": jugador_en_partido_id}]*}` |
