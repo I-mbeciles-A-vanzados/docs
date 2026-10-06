@@ -41,9 +41,9 @@
 | **`ws/partidos/{partido_id}`** | inicio_partido | Mostrar los datos de los equipos al iniciar el partido. | `{"evento": "inicio_partido","club_izquierda": {"club_id":,"nombre": ,"titulares": [{"id": ,"dorsal": ,"nombre": }],"suplentes": [{"id": ,"dorsal": ,"nombre": }]},"club_derecha": {"club_id": ,"nombre": ,"titulares": [{"id": ,"dorsal": ,"nombre": }],"suplentes": [{"id": ,"dorsal": ,"nombre": }]}}` |
 | | Tick | Mostrar el partido en curso en el tick actual. Timer, posicion de la pelota y datos de los jugadores. | `{"evento": "tick", "Jugadores": [{"id": ,"dorsal": , "posicion": [x, y]}], "pelota": [x,y]}` |
 | | Asignacion comportamiento | Actualizar el comportamiento del jugador. Tambien se manda en tick 0. | `{"Jugador": jugador_id, "Comportamiento": nombre_comportamiento}` |
-| | Gol | Actualizar el marcador de goles | `{"event": "gol", "anotador": club_id}` |
+| | Gol | Actualizar el marcador de goles | `{"evento": "gol","id_club": ,"nombre_club":}` |
 | | Entretiempo | Pausa el juego y efectua los cambios. | `{"event": "entretiempo", "cambios": [{"sale": jugador_en_partido_id, "entra": jugador_en_partido_id}]*}` |
-| | Finalizar | Finaliza el juego | `{"event": "finalizar", "ganador": "nombre_club", "logo_ganador": dir_logo, "goles_ganador": goles, "goles_perdedor": goles}` |
+| | partido_finalizado | Informa del final del partido y el ganador (O empate) | `{"evento": "partido_finalizado","resultado": ,"ganador": None si hay empate,"goles_club_izquierda": ,"goles_club_derecha":}` |
 | **`ws/liga/{liga_id}`** | Un club se unió | Actualizar la lista de clubes de la liga | `{"event": "union", "nuevo_club_id": club_id, nuevo_club_nombre: nombre_club, "avatar": dir_logo}` |
 | | Un club abandonó | Actualizar la lista de clubes de la liga | `{"event": "abandono", "club_eliminado" : club_id}` |
 | | Liga iniciada | Crear fixture, iniciar partidos que correspondan | `{"event": "liga_iniciada"}` |
